@@ -1,0 +1,15 @@
+# secrets and personal notes
+.env
+private/
+
+# build and run output
+logs/
+target/
+node_modules/
+dist/
+
+# editor and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
